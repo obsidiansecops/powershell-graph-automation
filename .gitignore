@@ -1,0 +1,43 @@
+# PowerShell / .NET
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.zip
+[Bb]in/
+[Oo]bj/
+
+# Reports and local output
+*.csv
+!Samples/**/*.csv
+Reports/
+Output/
+Logs/
+*.log
+
+# Secrets and local config
+*.pfx
+*.p12
+*.pem
+*.key
+.appsettings*.json
+local.settings.json
+secrets/
+.env
+.env.*
+
+# Editors and OS
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# PowerShell transcripts and analysis
+*.trn
+PSScriptAnalyzerResults.xml
+TestResults/

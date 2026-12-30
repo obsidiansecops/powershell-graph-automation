@@ -1,0 +1,3 @@
+SerialNumber,WindowsProductId,HardwareHash,GroupTag,AssignedUser
+EXAMPLESERIAL001,,REPLACE_WITH_BASE64_HARDWARE_HASH,Standard,j.smith@contoso.com
+EXAMPLESERIAL002,,REPLACE_WITH_BASE64_HARDWARE_HASH,Kiosk,
